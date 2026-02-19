@@ -1,0 +1,4 @@
+timestamp,label,confidence
+1712345678,pothole,0.87
+1712345680,crack,0.92
+1712345683,debris,0.76
